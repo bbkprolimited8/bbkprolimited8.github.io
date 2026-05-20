@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBK Pro Limited OÜ</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #0d1b2a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        a {
+            color: #1fb6ff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(13, 27, 42, 0.9);
+            display: flex;
+            justify-content: center;
+            padding: 1rem 0;
+            z-index: 1000;
+        }
+        nav a {
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        header {
+            background: url('https://images.pexels.com/photos/3861973/pexels-photo-3861973.jpeg?auto=compress&cs=tinysrgb&w=1920') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #ffffff;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+        .section-separator {
+            height: 50px;
+            background: linear-gradient(to right, #1fb6ff, #0d1b2a, #1fb6ff);
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        section h2 {
+            font-size: 2.2rem;
+            color: #1fb6ff;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        section p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+        .services, .advantages, .process, .values, .priorities {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .card {
+            background-color: #1a2a3a;
+            padding: 20px;
+            margin: 15px;
+            flex: 1 1 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #1fb6ff;
+            color: #0d1b2a;
+            font-weight: bold;
+            border-radius: 50px;
+            text-align: center;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+        .cta-button:hover {
+            background-color: #0fa5d1;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: auto;
+        }
+        form input, form textarea {
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: none;
+            font-size: 1rem;
+        }
+        form input[type="submit"] {
+            background-color: #1fb6ff;
+            color: #0d1b2a;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form input[type="submit"]:hover {
+            background-color: #0fa5d1;
+        }
+        footer {
+            background-color: #0a1624;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        .error {
+            color: #ff4d4d;
+            font-size: 0.9rem;
+        }
+        .success {
+            color: #00ff99;
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#services">Teenused</a>
+        <a href="#advantages">Eelised</a>
+        <a href="#process">Protsess</a>
+        <a href="#about">Meist</a>
+        <a href="#mission">Missioon</a>
+        <a href="#values">Väärtused</a>
+        <a href="#priorities">Prioriteedid</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+
+    <header>
+        <h1>BBK Pro Limited OÜ</h1>
+        <p>Teie usaldusväärne IT-partner</p>
+        <a href="#contact" class="cta-button">Võta ühendust</a>
+    </header>
+
+    <div class="section-separator"></div>
+
+    <section id="services">
+        <h2>Meie Teenused</h2>
+        <div class="services">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="IT Töötajate teenused">
+                <h3>IT Töötajate Teenused</h3>
+                <p>Pakume professionaalseid IT tööjõuteenuseid, sealhulgas spetsialistide värbamist ja personalihaldust, et teie ettevõte saaks õigeid inimesi õigel ajal.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3184299/pexels-photo-3184299.jpeg?auto=compress&cs=tinysrgb&w=600" alt="IT Tugi">
+                <h3>IT Tugi</h3>
+                <p>Pakkume täielikku IT tuge, sealhulgas süsteemihaldust, veaparandusi ja tehnilist nõustamist, et teie IT-infrastruktuur toimiks sujuvalt.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Administratiiv- ja tugiteenused">
+                <h3>Administratiiv- ja Tugiteenused</h3>
+                <p>Meie teenused hõlmavad administratiivset tuge ja jäätmekäitlusteenuseid, et teie ettevõte saaks keskenduda oma põhitegevusele.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/5834236/pexels-photo-5834236.jpeg" alt="Investeerimis- ja finantsnõustamine">
+                <h3>Investeerimis- ja Finantsnõustamine</h3>
+                <p>Pakume strateegilist investeerimisnõu ja finantskonsultatsiooni, et aidata teil teha teadlikke otsuseid ja kasvatada ettevõtte väärtust.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="advantages">
+        <h2>Meie Eelised</h2>
+        <div class="advantages">
+            <div class="card">
+                <h3>Kogemus</h3>
+                <p>Meie meeskonnal on aastatepikkune kogemus IT ja finantsvaldkonnas, mis tagab professionaalse teenuse igas projektis.</p>
+            </div>
+            <div class="card">
+                <h3>Kohandatud lahendused</h3>
+                <p>Pakume lahendusi, mis on kohandatud teie ettevõtte spetsiifikale, et maksimeerida efektiivsust ja tulemuslikkust.</p>
+            </div>
+            <div class="card">
+                <h3>Usaldusväärsus</h3>
+                <p>Meie kliendid saavad tugineda stabiilsele ja läbipaistvale partnerlusele, mis aitab neil saavutada pikaajalisi eesmärke.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="process">
+        <h2>Meie Töötamise Protsess</h2>
+        <div class="process">
+            <div class="card">
+                <h3>1. Konsultatsioon</h3>
+                <p>Alustame iga projekti sügava arutelu ja analüüsiga, et mõista kliendi vajadusi ja eesmärke.</p>
+            </div>
+            <div class="card">
+                <h3>2. Lahenduse planeerimine</h3>
+                <p>Koostame kohandatud plaani, mis sisaldab tegevusi, ajakava ja eelarvet.</p>
+            </div>
+            <div class="card">
+                <h3>3. Rakendamine</h3>
+                <p>Meie meeskond viib plaani ellu, tagades kõrge kvaliteedi ja tähtaegade järgimise.</p>
+            </div>
+            <div class="card">
+                <h3>4. Tugi ja hooldus</h3>
+                <p>Pakkume pidevat tuge ja konsultatsiooni, et tagada jätkusuutlik edu.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="about">
+        <h2>Meist</h2>
+        <p>BBK Pro Limited OÜ on juhtiv IT ja finantskonsultatsiooni pakkuja Eestis. Meie eesmärk on pakkuda kõrgekvaliteedilisi lahendusi, mis toetavad ettevõtteid tehnoloogia, investeerimise ja administratiivse efektiivsuse valdkonnas.</p>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="mission">
+        <h2>Meie Missioon</h2>
+        <p>Meie missioon on pakkuda tipptasemel IT- ja finantsteenuseid, mis aitavad ettevõtetel kasvada ja saavutada oma ärieesmärke usaldusväärselt ja efektiivselt.</p>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="values">
+        <h2>Meie Väärtused</h2>
+        <div class="values">
+            <div class="card">
+                <h3>Usaldusväärsus</h3>
+                <p>Meie kliendid saavad alati tugineda meie läbipaistvale ja professionaalsele lähenemisele.</p>
+            </div>
+            <div class="card">
+                <h3>Innovatsioon</h3>
+                <p>Otsime pidevalt uusi tehnoloogiaid ja meetodeid, et pakkuda parimaid lahendusi.</p>
+            </div>
+            <div class="card">
+                <h3>Kliendikesksus</h3>
+                <p>Seame kliendi vajadused ja eesmärgid igas projektis esikohale.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="priorities">
+        <h2>Meie Prioriteedid</h2>
+        <div class="priorities">
+            <div class="card">
+                <h3>Tipptasemel teenus</h3>
+                <p>Pühendume kvaliteedile ja professionaalsusele igas projektis.</p>
+            </div>
+            <div class="card">
+                <h3>Tulemuslikkus</h3>
+                <p>Fookus on mõõdetavatel tulemustel ja pikaajalisel kliendirahulolu.</p>
+            </div>
+            <div class="card">
+                <h3>Kestlik areng</h3>
+                <p>Toetame ettevõtteid lahendustega, mis on jätkusuutlikud ja pikaajalised.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="contact">
+        <h2>Võta Ühendust</h2>
+        <p>Asukoht: Meistri tn 6, Tallinn, 13517 Harjumaa</p>
+        <p>Email: <a href="mailto:contact@bbkprolimited.org">contact@bbkprolimited.org</a></p>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Täisnimi" required>
+            <input type="email" id="email" placeholder="E-post" required>
+            <textarea id="message" placeholder="Teie sõnum" rows="5" required></textarea>
+            <input type="submit" value="Saada sõnum">
+            <p class="error" id="errorMsg"></p>
+            <p class="success" id="successMsg"></p>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 BBK Pro Limited OÜ. Kõik õigused kaitstud.
+    </footer>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        const errorMsg = document.getElementById('errorMsg');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            errorMsg.textContent = '';
+            successMsg.textContent = '';
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !message) {
+                errorMsg.textContent = 'Palun täitke kõik väljad korrektselt.';
+                return;
+            }
+
+            const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/i;
+            if (!emailPattern.test(email)) {
+                errorMsg.textContent = 'Palun sisestage korrektne e-posti aadress.';
+                return;
+            }
+
+            successMsg.textContent = 'Teie sõnum on edukalt saadetud!';
+            form.reset();
+        });
+    </script>
+</body>
+</html>
